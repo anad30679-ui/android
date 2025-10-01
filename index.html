@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta lang="UTF-8">
+    <title>Adam</title>
+    <style>
+        body {
+            font-family: 'segoe UI', sans-serif;
+            background-color:white;
+            direction: rtl;
+            text-align:center;
+            margin: 10;
+            padding: 0;
+        }
+        ul {
+            max-width: 800px;
+            margin: 50px auto;
+            direction: rtl;
+            background-color:rgba(53, 51, 51, 0.986);
+            padding: 40px;
+            box-shadow: 0 0 100px rgb(83, 70, 70);
+            border-radius: 100px;
+        }
+        d {
+            color:red;
+            
+        }
+        z {
+            text-align:left;
+            color:rgb(250, 250, 250);
+        }
+    </style>
+</head>
+<body>
+    <div class="تسجيل">
+        <ul>
+        <d><h1>يرجي تسجيل الدخول للتكمله</h1></d>
+           <z>
+  <h2>
+    XXX XXX XX X : للتواصل معنا<br><br>
+    Gmil: anad30679gmail.com <br><br>
+    و يمكنك التواصل معنا من خلال هذا الرابط<br><br>
+    <a href="https://chat.whatsapp.com/JFAklekF5eFFUmqgDT2kvB?mode=ems_copy_t" target="_blank" style="color:green;">whatsapp.com</a>
+  </h2>
+</z>
+            
+           </ul>
+             
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta lang="UTF-8">
+    <style>
+       body {
+        max-width: 900px;
+      margin: 50px auto;
+      direction: rtl;
+      background-color: rgb(14, 8, 29);
+      padding: 40px;
+      box-shadow: 0 0 100px rgb(106, 105, 110);
+      border-radius:   100px
+       }
+       .موقع{
+        max-width: 800px;
+      margin: 50px auto;
+      direction: rtl;
+      background-color: rgb(7, 7, 7);
+      padding: 40px;
+      box-shadow: 0 0 100px rgb(141, 131, 148);
+      border-radius:  100px;
+       }
+       label {
+        color: rgb(247, 5, 5);
+        font-weight: bold;
+       }
+       input {
+            padding: 8px;
+            margin: 10px;
+            width: 250px;
+       }
+       Button {
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+       }
+       h1 {
+        color: white;
+       }
+    </style>
+</head><br><br><br><h1>|<br>
+                       |<br>
+                       |<br>
+                       /\<br>
+                      
+</h1><br><br>
+<body>
+    <div class="موقع تسجيل">
+        <h1>تسجيل دخول</h1><br>
+   
+    <label for="name">Name:</label><br>
+    <input type="text" id="name"><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password"><br>
+    <br>
+    <button onclick="login()">Logen</button><br>
+
+    <script>
+        function login() {
+            const name = document.getElementById("name").value.trim();
+            const password = document.getElementById("password").value.trim();
+
+            const storedName = localStorage.getItem("userName");
+            const storedPassword = localStorage.getItem("userPassword");
+
+            if (name === storedName && password === storedPassword) {
+                alert("تم تسجيل الدخول بنجاح!");
+                window.location.href = "https://anad30679-ui.github.io/CV-ADAM/";
+            } else {
+                alert("يرجي انشاء حساب او ان بيناتك غير صحيحه");
+            }
+        }
+    </script>
+    <div><br>
+        <a href="now1.html">انشاء حساب</a>
+    </div>
+   
+</div>
+</body>
+</html>
